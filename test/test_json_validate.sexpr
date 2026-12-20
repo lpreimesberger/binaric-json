@@ -1,0 +1,17 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%s1 (const str "null"))
+  (%r1 (call @json_validate %s1))
+  (%s2 (const str "01"))
+  (%r2 (call @json_validate %s2))
+  (%s3 (const str "{\"a\":[1,2]}"))
+  (%r3 (call @json_validate %s3))
+  (%s4 (const str "{\"a\":1,}"))
+  (%r4 (call @json_validate %s4))
+  (%nr2 (prim not %r2))
+  (%nr4 (prim not %r4))
+  (%a1 (prim and %r1 %nr2))
+  (%a2 (prim and %r3 %nr4))
+  (%out (prim and %a1 %a2))
+  (results %out))

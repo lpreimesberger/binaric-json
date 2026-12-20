@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "name": "binaric-json",
+  "license": "MIT",
+  "copyright": [
+    "Copyright (c) 2026 Creative Artistic Technology Camp"
+  ],
+  "store": ".binaric",
+  "roots": {
+    "json_validate": "json_validate",
+    "json_type": "json_type",
+    "json_get": "json_get",
+    "json_array_len": "json_array_len",
+    "json_array_get": "json_array_get",
+    "json_get_path": "json_get_path",
+    "json_as_str": "json_as_str",
+    "json_as_i64": "json_as_i64",
+    "json_as_bool": "json_as_bool",
+    "json_is_null": "json_is_null",
+    "json_get_str": "json_get_str",
+    "json_get_i64": "json_get_i64",
+    "json_get_bool": "json_get_bool",
+    "json_escape": "json_escape",
+    "json_quote": "json_quote",
+    "json_kv_str": "json_kv_str",
+    "json_kv_i64": "json_kv_i64",
+    "json_kv_bool": "json_kv_bool",
+    "json_kv_raw": "json_kv_raw",
+    "json_join_comma": "json_join_comma",
+    "json_wrap_obj": "json_wrap_obj",
+    "json_wrap_arr": "json_wrap_arr"
+  },
+  "targets": {
+    "binaric-json": {
+      "kind": "bundle",
+      "roots": ["*"],
+      "out": "dist/binaric-json.bnr"
+    }
+  },
+  "tests": [
+    { "name": "json_validate", "root": "test_json_validate", "args": [], "expect_bool": true },
+    { "name": "json_type", "root": "test_json_type", "args": [], "expect_bool": true },
+    { "name": "json_get", "root": "test_json_get", "args": [], "expect_bool": true },
+    { "name": "json_array_len", "root": "test_json_array_len", "args": [], "expect_bool": true },
+    { "name": "json_array_get", "root": "test_json_array_get", "args": [], "expect_bool": true },
+    { "name": "json_get_path", "root": "test_json_get_path", "args": [], "expect_bool": true },
+    { "name": "json_as_str", "root": "test_json_as_str", "args": [], "expect_bool": true },
+    { "name": "json_as_i64", "root": "test_json_as_i64", "args": [], "expect_bool": true },
+    { "name": "json_as_bool", "root": "test_json_as_bool", "args": [], "expect_bool": true },
+    { "name": "json_is_null", "root": "test_json_is_null", "args": [], "expect_bool": true },
+    { "name": "json_get_str", "root": "test_json_get_str", "args": [], "expect_bool": true },
+    { "name": "json_get_i64", "root": "test_json_get_i64", "args": [], "expect_bool": true },
+    { "name": "json_get_bool", "root": "test_json_get_bool", "args": [], "expect_bool": true },
+    { "name": "json_escape", "root": "test_json_escape", "args": [], "expect_bool": true },
+    { "name": "json_quote", "root": "test_json_quote", "args": [], "expect_bool": true },
+    { "name": "json_kv_str", "root": "test_json_kv_str", "args": [], "expect_bool": true },
+    { "name": "json_kv_i64", "root": "test_json_kv_i64", "args": [], "expect_bool": true },
+    { "name": "json_kv_bool", "root": "test_json_kv_bool", "args": [], "expect_bool": true },
+    { "name": "json_kv_raw", "root": "test_json_kv_raw", "args": [], "expect_bool": true },
+    { "name": "json_join_comma", "root": "test_json_join_comma", "args": [], "expect_bool": true },
+    { "name": "json_wrap_obj", "root": "test_json_wrap_obj", "args": [], "expect_bool": true },
+    { "name": "json_wrap_arr", "root": "test_json_wrap_arr", "args": [], "expect_bool": true }
+  ]
+}

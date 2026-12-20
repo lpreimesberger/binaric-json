@@ -1,0 +1,9 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%true (const bool true))
+  (%k (const str "k"))
+  (%r (call @json_kv_bool %k %true))
+  (%e (const str "\"k\":true"))
+  (%out (prim str_eq %r %e))
+  (results %out))

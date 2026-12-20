@@ -1,0 +1,10 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%o (const str "{\"a\":\"x\"}"))
+  (%k (const str "a"))
+  ((%ok %v) (call @json_get_str %o %k))
+  (%x (const str "x"))
+  (%c (prim str_eq %v %x))
+  (%out (prim and %ok %c))
+  (results %out))

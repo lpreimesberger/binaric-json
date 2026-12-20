@@ -1,0 +1,10 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%seven (const i64 7))
+  (%o (const str "{\"a\":7}"))
+  (%k (const str "a"))
+  ((%ok %v) (call @json_get_i64 %o %k))
+  (%c (prim eq %v %seven))
+  (%out (prim and %ok %c))
+  (results %out))

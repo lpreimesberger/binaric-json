@@ -1,0 +1,16 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%s1 (const str "true"))
+  ((%ok1 %v1) (call @json_as_bool %s1))
+  (%a1 (prim and %ok1 %v1))
+  (%s2 (const str "false"))
+  ((%ok2 %v2) (call @json_as_bool %s2))
+  (%n2 (prim not %v2))
+  (%a2 (prim and %ok2 %n2))
+  (%s3 (const str "1"))
+  ((%ok3 %v3) (call @json_as_bool %s3))
+  (%n3 (prim not %ok3))
+  (%a12 (prim and %a1 %a2))
+  (%out (prim and %a12 %n3))
+  (results %out))

@@ -1,0 +1,9 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%k (const str "k"))
+  (%raw (const str "[1]"))
+  (%r (call @json_kv_raw %k %raw))
+  (%e (const str "\"k\":[1]"))
+  (%out (prim str_eq %r %e))
+  (results %out))

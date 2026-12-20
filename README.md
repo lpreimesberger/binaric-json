@@ -81,6 +81,27 @@ binaric bundle inspect dist/binaric-json.bnr
 python3 test/oracle.py              # differential tests vs Python json
 ```
 
+## Published package
+
+The library ships as one signed package in the catalog published at
+<https://lpreimesberger.github.io/binaric-json>. Trust keys are committed in
+[`keys/`](keys/).
+
+| field | value |
+| --- | --- |
+| package | `binaric-json` (seq 1) |
+| bundle id | `91c5b07504de6f052ad598c4da8a128d31a37456cebab04165cb0c12bc936f72` |
+| author fingerprint | `d330227ca04ca3303d74d0ba31b67f207725f0b8c671b6077db85fb6a218e023` |
+| license | `MIT` |
+
+```sh
+binaric pkg search --index https://lpreimesberger.github.io/binaric-json \
+  --trust keys/catalog.bpub.json
+binaric pkg get d330227ca04ca3303d74d0ba31b67f207725f0b8c671b6077db85fb6a218e023/binaric-json \
+  --index https://lpreimesberger.github.io/binaric-json \
+  --trust keys/author.bpub.json --catalog-trust keys/catalog.bpub.json
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Creative Artistic Technology Camp.

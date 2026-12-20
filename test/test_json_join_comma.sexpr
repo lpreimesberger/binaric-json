@@ -1,0 +1,18 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%a (const str "a"))
+  (%b (const str "b"))
+  (%empty (const str ""))
+  (%r1 (call @json_join_comma %a %b))
+  (%e1 (const str "a,b"))
+  (%c1 (prim str_eq %r1 %e1))
+  (%r2 (call @json_join_comma %empty %b))
+  (%e2 (const str "b"))
+  (%c2 (prim str_eq %r2 %e2))
+  (%r3 (call @json_join_comma %a %empty))
+  (%e3 (const str "a"))
+  (%c3 (prim str_eq %r3 %e3))
+  (%c12 (prim and %c1 %c2))
+  (%out (prim and %c12 %c3))
+  (results %out))

@@ -1,0 +1,13 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%s1 (const str "null"))
+  (%r1 (call @json_is_null %s1))
+  (%s2 (const str "  null  "))
+  (%r2 (call @json_is_null %s2))
+  (%s3 (const str "0"))
+  (%r3 (call @json_is_null %s3))
+  (%n3 (prim not %r3))
+  (%a1 (prim and %r1 %r2))
+  (%out (prim and %a1 %n3))
+  (results %out))

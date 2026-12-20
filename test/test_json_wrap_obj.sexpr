@@ -1,0 +1,8 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%body (const str "a"))
+  (%r (call @json_wrap_obj %body))
+  (%e (const str "{a}"))
+  (%out (prim str_eq %r %e))
+  (results %out))

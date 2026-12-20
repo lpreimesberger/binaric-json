@@ -1,0 +1,13 @@
+; Copyright (c) 2026 Creative Artistic Technology Camp
+; SPDX-License-Identifier: MIT
+(program [] () -> (bool)
+  (%s1 (const str "a\"b"))
+  (%r1 (call @json_escape %s1))
+  (%e1 (const str "a\\\"b"))
+  (%c1 (prim str_eq %r1 %e1))
+  (%s2 (const str "plain"))
+  (%r2 (call @json_escape %s2))
+  (%e2 (const str "plain"))
+  (%c2 (prim str_eq %r2 %e2))
+  (%out (prim and %c1 %c2))
+  (results %out))
